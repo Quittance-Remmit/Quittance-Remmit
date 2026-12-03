@@ -38,7 +38,7 @@ jobs:
         run: >-
           pnpm --filter @quittance/api exec tsx scripts/deploy-contract.ts
           ../../contracts/target/wasm32v1-none/release/invoice_settlement.wasm
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: invoice_settlement-wasm
           path: contracts/target/wasm32v1-none/release/invoice_settlement.wasm
